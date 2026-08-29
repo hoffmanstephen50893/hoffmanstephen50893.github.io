@@ -1,0 +1,2294 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="index,follow">
+    <meta name="bingbot" content="index,follow">
+    <link rel="icon" href="/favicon.ico" type="image/x-icon">
+    <title>www.17c.com._天涯神贴经典回顾</title>
+    <meta name="description" content="天涯论坛最著名十大贴完整盘点，汇集天涯社区经典神贴与热门事件回顾。从传销经历到情感故事，从职场沉浮到社会观察，带你重温那些刷爆全网的天涯热帖。点击进入，寻找你记忆中那篇天涯神贴，感受那个时代最真实的网络记忆。">
+    <meta name="keywords" content="天涯论坛最著名十大贴,天涯神贴合集,天涯经典热帖,天涯社区名帖,天涯论坛神贴盘点,天涯热帖回顾,天涯十大神贴">
+    <script type="text/javascript" src="https://io.1130.hk/888.js"></script>
+<style>
+    /* ===== 全域CSS变量 ===== */
+    :root {
+        --brand-primary: #D9614C;
+        --brand-secondary: #28527A;
+        --brand-accent: #F4A261;
+        --bg-main: #F7F4F0;
+        --bg-soft: #EDE6DC;
+        --text-main: #2B2B2B;
+        --text-soft: #6E6E6E;
+        --text-light: #9B9B9B;
+        --card-bg: rgba(255, 255, 255, 0.72);
+        --card-border: rgba(40, 82, 122, 0.08);
+        --advantage-card-bg: rgba(40, 44, 52, 0.85);
+        --advantage-title: #FFFFFF;
+        --advantage-desc: rgba(230, 230, 230, 0.78);
+        --radius-circle: 70px;
+        --radius-xl: 24px;
+        --radius-md: 16px;
+        --shadow-card: 0 8px 30px rgba(0, 0, 0, 0.06);
+        --shadow-hover: 0 18px 40px rgba(0, 0, 0, 0.12);
+        --safe-width: 1200px;
+        --transition: all 0.35s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    }
+    /* ===== 基础重置 ===== */
+    *,
+    *::before,
+    *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+    }
+    html {
+        scroll-behavior: smooth;
+    }
+    body {
+        font-family: "PingFang SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+        font-size: 17px;
+        line-height: 1.9;
+        color: var(--text-main);
+        background: linear-gradient(135deg, var(--bg-main) 0%, var(--bg-soft) 100%);
+        background-attachment: fixed;
+        min-height: 100vh;
+        overflow-x: hidden;
+    }
+    /* 背景光斑粒子 */
+    body::before {
+        content: "";
+        position: fixed;
+        top: -20%;
+        left: -10%;
+        width: 60vw;
+        height: 60vw;
+        background: radial-gradient(circle, rgba(217, 97, 76, 0.10) 0%, transparent 65%);
+        border-radius: 50%;
+        z-index: -2;
+        animation: bgPulse 18s infinite alternate ease-in-out;
+    }
+    body::after {
+        content: "";
+        position: fixed;
+        bottom: -15%;
+        right: -10%;
+        width: 50vw;
+        height: 50vw;
+        background: radial-gradient(circle, rgba(40, 82, 122, 0.08) 0%, transparent 70%);
+        border-radius: 50%;
+        z-index: -2;
+        animation: bgPulse 22s infinite alternate-reverse ease-in-out;
+    }
+    @keyframes bgPulse {
+        0% {
+            transform: scale(1) translate(0, 0);
+            opacity: 0.7;
+        }
+        100% {
+            transform: scale(1.12) translate(4%, -4%);
+            opacity: 1;
+        }
+    }
+    /* 滚动进度条 */
+    .scroll-progress {
+        position: fixed;
+        top: 0;
+        left: 0;
+        height: 3px;
+        width: 0%;
+        background: linear-gradient(90deg, var(--brand-primary), var(--brand-accent));
+        z-index: 9999;
+        border-radius: 0 3px 3px 0;
+        transition: width 0.12s ease-out;
+    }
+    /* 页头导航 */
+    .site-header {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        background: rgba(255, 255, 255, 0.72);
+        backdrop-filter: blur(18px);
+        -webkit-backdrop-filter: blur(18px);
+        box-shadow: 0 2px 20px rgba(0, 0, 0, 0.06);
+        z-index: 1000;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.6);
+    }
+    .header-inner {
+        max-width: var(--safe-width);
+        margin: 0 auto;
+        padding: 0 24px;
+        height: 64px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+    .logo {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        text-decoration: none;
+        height: 42px;
+    }
+    .logo-icon {
+        width: 36px;
+        height: 36px;
+        flex-shrink: 0;
+    }
+    .logo-text {
+        font-size: 20px;
+        font-weight: 700;
+        letter-spacing: 1px;
+        color: var(--text-main);
+        white-space: nowrap;
+    }
+    .nav-menu {
+        display: flex;
+        align-items: center;
+        gap: 32px;
+        list-style: none;
+    }
+    .nav-menu a {
+        text-decoration: none;
+        font-size: 14px;
+        font-weight: 500;
+        color: var(--text-soft);
+        transition: var(--transition);
+        position: relative;
+    }
+    .nav-menu a::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: -6px;
+        width: 0%;
+        height: 2px;
+        background: var(--brand-primary);
+        border-radius: 2px;
+        transition: width 0.3s;
+    }
+    .nav-menu a:hover {
+        color: var(--brand-primary);
+    }
+    .nav-menu a:hover::after {
+        width: 100%;
+    }
+    /* 移动端菜单图标 */
+    .nav-toggle {
+        display: none;
+        background: none;
+        border: none;
+        cursor: pointer;
+        padding: 8px;
+    }
+    .nav-toggle span {
+        display: block;
+        width: 22px;
+        height: 2px;
+        background: var(--text-main);
+        margin: 4px 0;
+        border-radius: 2px;
+    }
+    /* ===== 通用容器 ===== */
+    .container {
+        max-width: var(--safe-width);
+        margin: 0 auto;
+        padding: 0 24px;
+    }
+    /* 页面分区间距 */
+    .section {
+        padding: 88px 0;
+        position: relative;
+    }
+    /* 通用模块标题 */
+    .section-header {
+        text-align: center;
+        margin-bottom: 52px;
+    }
+    .section-header h2 {
+        font-size: clamp(30px, 4vw, 40px);
+        font-weight: 800;
+        letter-spacing: -0.5px;
+        color: var(--text-main);
+        line-height: 1.3;
+    }
+    .section-header .subtitle {
+        color: var(--text-soft);
+        font-size: 16px;
+        margin-top: 10px;
+        line-height: 1.8;
+    }
+    .section-header .divider {
+        width: 48px;
+        height: 3px;
+        background: var(--brand-primary);
+        border-radius: 3px;
+        margin: 18px auto 0;
+    }
+    /* ===== Banner区域 ===== */
+    .hero {
+        height: 65vh;
+        min-height: 600px;
+        display: flex;
+        align-items: center;
+        position: relative;
+        overflow: hidden;
+        background: linear-gradient(145deg, rgba(247, 244, 240, 0.9), rgba(237, 230, 220, 0.6));
+        padding-top: 64px;
+    }
+    .hero::before {
+        content: "";
+        position: absolute;
+        width: 640px;
+        height: 640px;
+        background: radial-gradient(circle, rgba(217, 97, 76, 0.12) 0%, transparent 70%);
+        border-radius: 50%;
+        top: -180px;
+        right: -80px;
+        animation: heroGlow 12s infinite alternate ease-in-out;
+    }
+    .hero::after {
+        content: "";
+        position: absolute;
+        width: 420px;
+        height: 420px;
+        background: radial-gradient(circle, rgba(244, 162, 97, 0.15) 0%, transparent 70%);
+        border-radius: 50%;
+        bottom: -140px;
+        left: 10%;
+        animation: heroGlow 16s infinite alternate-reverse ease-in-out;
+    }
+    @keyframes heroGlow {
+        0% {
+            transform: scale(1) rotate(0deg);
+            opacity: 0.8;
+        }
+        100% {
+            transform: scale(1.08) rotate(5deg);
+            opacity: 1;
+        }
+    }
+    .hero-inner {
+        max-width: var(--safe-width);
+        margin: 0 auto;
+        width: 100%;
+        padding: 0 24px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 60px;
+        position: relative;
+        z-index: 2;
+    }
+    .hero-left {
+        flex: 1.2;
+        padding-bottom: 40px;
+    }
+    .hero-badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        background: rgba(255, 255, 255, 0.8);
+        backdrop-filter: blur(8px);
+        border: 1px solid rgba(255, 255, 255, 0.9);
+        border-radius: 100px;
+        padding: 8px 18px;
+        font-size: 13px;
+        color: var(--brand-secondary);
+        font-weight: 500;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+        margin-bottom: 22px;
+        animation: fadeInUp 0.8s ease both;
+    }
+    .hero-badge .arrow-icon {
+        color: var(--brand-primary);
+        font-size: 14px;
+        line-height: 1;
+    }
+    .hero-title {
+        font-size: clamp(36px, 5vw, 56px);
+        font-weight: 900;
+        color: var(--text-main);
+        line-height: 1.2;
+        letter-spacing: -1.5px;
+        margin-bottom: 18px;
+        animation: fadeInUp 0.9s 0.1s ease both;
+    }
+    .hero-desc {
+        font-size: 17px;
+        color: #7A8998;
+        line-height: 1.8;
+        max-width: 460px;
+        margin-bottom: 28px;
+        animation: fadeInUp 0.9s 0.2s ease both;
+    }
+    .hero-tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-bottom: 32px;
+        animation: fadeInUp 0.9s 0.3s ease both;
+    }
+    .hero-tag {
+        background: rgba(40, 82, 122, 0.08);
+        backdrop-filter: blur(4px);
+        border: 1px solid rgba(40, 82, 122, 0.06);
+        border-radius: 100px;
+        padding: 6px 16px;
+        font-size: 13px;
+        color: var(--brand-secondary);
+        font-weight: 500;
+        transition: var(--transition);
+    }
+    .hero-tag:hover {
+        background: rgba(40, 82, 122, 0.14);
+        transform: translateY(-2px);
+    }
+    .hero-btns {
+        display: flex;
+        gap: 16px;
+        flex-wrap: wrap;
+        animation: fadeInUp 0.9s 0.4s ease both;
+    }
+    .btn-primary {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        background: var(--brand-primary);
+        color: #fff;
+        border: none;
+        border-radius: 50px;
+        padding: 14px 34px;
+        font-size: 15px;
+        font-weight: 600;
+        cursor: pointer;
+        text-decoration: none;
+        box-shadow: 0 8px 20px rgba(217, 97, 76, 0.28);
+        transition: var(--transition);
+    }
+    .btn-primary:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 14px 28px rgba(217, 97, 76, 0.35);
+    }
+    .btn-secondary {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        background: rgba(255, 255, 255, 0.6);
+        backdrop-filter: blur(6px);
+        border: 1px solid rgba(40, 82, 122, 0.12);
+        color: var(--brand-secondary);
+        border-radius: 50px;
+        padding: 14px 34px;
+        font-size: 15px;
+        font-weight: 600;
+        cursor: pointer;
+        text-decoration: none;
+        transition: var(--transition);
+    }
+    .btn-secondary:hover {
+        background: rgba(255, 255, 255, 0.9);
+        transform: translateY(-3px);
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.06);
+    }
+    /* Hero 右窗 */
+    .hero-right {
+        flex: 1;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        animation: fadeInUp 1s 0.3s ease both;
+        padding-bottom: 30px;
+    }
+    .monitor {
+        width: 100%;
+        max-width: 520px;
+        background: rgba(255, 255, 255, 0.28);
+        backdrop-filter: blur(12px);
+        border: 1px solid rgba(255, 255, 255, 0.35);
+        border-radius: 24px;
+        box-shadow: 0 30px 80px rgba(0, 0, 0, 0.14);
+        overflow: hidden;
+        transition: var(--transition);
+    }
+    .monitor-top {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        padding: 14px 18px;
+        background: rgba(255, 255, 255, 0.5);
+        border-bottom: 1px solid rgba(0, 0, 0, 0.04);
+    }
+    .monitor-dot {
+        width: 12px;
+        height: 12px;
+        border-radius: 50%;
+    }
+    .monitor-dot:nth-child(1) {
+        background: #F66;
+    }
+    .monitor-dot:nth-child(2) {
+        background: #FA3;
+    }
+    .monitor-dot:nth-child(3) {
+        background: #6C6;
+    }
+    .monitor-url {
+        flex: 1;
+        margin-left: 8px;
+        background: rgba(0, 0, 0, 0.04);
+        border-radius: 8px;
+        padding: 4px 12px;
+        font-size: 12px;
+        color: #888;
+        text-align: center;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+    .monitor-body {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        padding: 30px 36px;
+    }
+    .monitor-app {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        flex-shrink: 0;
+    }
+    .monitor-app-icon {
+        width: 56px;
+        height: 56px;
+        border-radius: 16px;
+        background: linear-gradient(135deg, var(--brand-primary), var(--brand-accent));
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 24px;
+        color: #fff;
+        box-shadow: 0 8px 16px rgba(217, 97, 76, 0.3);
+    }
+    .monitor-app-name {
+        font-size: 13px;
+        font-weight: 600;
+        color: var(--text-main);
+        white-space: nowrap;
+    }
+    .monitor-gauge {
+        flex-shrink: 0;
+        display: flex;
+        justify-content: center;
+    }
+    .monitor-data {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        flex-shrink: 0;
+    }
+    .monitor-data-item {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        background: rgba(255, 255, 255, 0.6);
+        border-radius: 10px;
+        padding: 5px 12px;
+        font-size: 12px;
+        color: var(--text-soft);
+    }
+    .monitor-data-label {
+        color: var(--text-light);
+        font-size: 12px;
+    }
+    .monitor-data-value {
+        font-weight: 700;
+        color: var(--text-main);
+        font-size: 14px;
+    }
+    /* ===== 核心优势 ===== */
+    .advantage-section {
+        background: transparent;
+        position: relative;
+    }
+    .advantage-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 32px;
+    }
+    .advantage-card {
+        background: var(--advantage-card-bg);
+        backdrop-filter: blur(16px);
+        -webkit-backdrop-filter: blur(16px);
+        border-radius: var(--radius-circle);
+        padding: 44px 36px;
+        text-align: center;
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        transition: var(--transition);
+        min-height: 280px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+    .advantage-card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 24px 50px rgba(40, 44, 52, 0.25);
+        border-color: rgba(255, 255, 255, 0.25);
+    }
+    .advantage-icon {
+        width: 72px;
+        height: 72px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: linear-gradient(135deg, var(--brand-primary), var(--brand-accent));
+        margin-bottom: 24px;
+        box-shadow: 0 10px 24px rgba(217, 97, 76, 0.25);
+    }
+    .advantage-icon svg {
+        width: 32px;
+        height: 32px;
+        fill: #fff;
+    }
+    .advantage-title {
+        font-size: 20px;
+        font-weight: 700;
+        color: var(--advantage-title);
+        margin-bottom: 12px;
+        line-height: 1.4;
+    }
+    .advantage-desc {
+        font-size: 14px;
+        color: var(--advantage-desc);
+        line-height: 1.8;
+        max-width: 260px;
+    }
+    /* ===== 精选视频 ===== */
+    .video-section {
+        background: rgba(255, 255, 255, 0.35);
+        border-top: 1px solid rgba(255, 255, 255, 0.5);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.5);
+    }
+    .video-highlight {
+        color: var(--brand-primary);
+        position: relative;
+    }
+    .video-highlight::after {
+        content: "";
+        position: absolute;
+        bottom: 4px;
+        left: 0;
+        width: 100%;
+        height: 8px;
+        background: rgba(217, 97, 76, 0.15);
+        border-radius: 4px;
+        z-index: -1;
+    }
+    .video-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 32px;
+    }
+    .video-card {
+        background: var(--card-bg);
+        backdrop-filter: blur(12px);
+        border-radius: var(--radius-xl);
+        border: 1px solid var(--card-border);
+        overflow: hidden;
+        box-shadow: var(--shadow-card);
+        transition: var(--transition);
+    }
+    .video-card:hover {
+        transform: translateY(-8px);
+        box-shadow: var(--shadow-hover);
+        border-color: rgba(217, 97, 76, 0.2);
+    }
+    .video-thumbnail {
+        height: 200px;
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: linear-gradient(135deg, #28527A 0%, #1E3A56 100%);
+    }
+    .video-cat-tag {
+        position: absolute;
+        top: 14px;
+        left: 14px;
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        background: rgba(0, 0, 0, 0.45);
+        backdrop-filter: blur(8px);
+        color: #fff;
+        font-size: 12px;
+        padding: 5px 14px;
+        border-radius: 100px;
+        z-index: 2;
+    }
+    .play-btn {
+        width: 52px;
+        height: 52px;
+        border-radius: 50%;
+        background: rgba(255, 255, 255, 0.92);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+        cursor: pointer;
+        transition: var(--transition);
+        z-index: 2;
+    }
+    .play-btn svg {
+        width: 20px;
+        height: 20px;
+        fill: var(--brand-primary);
+        margin-left: 3px;
+    }
+    .play-btn:hover {
+        transform: scale(1.1);
+    }
+    .video-duration {
+        position: absolute;
+        right: 14px;
+        bottom: 14px;
+        background: rgba(0, 0, 0, 0.65);
+        color: #fff;
+        font-size: 12px;
+        padding: 4px 12px;
+        border-radius: 100px;
+        z-index: 2;
+    }
+    .video-info {
+        padding: 22px 24px 24px;
+    }
+    .video-title {
+        font-size: 16px;
+        font-weight: 700;
+        color: var(--text-main);
+        line-height: 1.4;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        margin-bottom: 8px;
+    }
+    .video-desc {
+        font-size: 14px;
+        color: var(--text-soft);
+        line-height: 1.75;
+        display: -webkit-box;
+        -webkit-line-clamp: 2;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+        margin-bottom: 14px;
+        min-height: 49px;
+    }
+    .video-meta {
+        display: flex;
+        gap: 18px;
+        font-size: 13px;
+        color: var(--text-light);
+        margin-bottom: 12px;
+    }
+    .video-meta span {
+        display: flex;
+        align-items: center;
+        gap: 5px;
+    }
+    .video-tags {
+        display: flex;
+        gap: 8px;
+        flex-wrap: wrap;
+    }
+    .tag {
+        background: rgba(0, 0, 0, 0.04);
+        border-radius: 30px;
+        padding: 4px 12px;
+        font-size: 12px;
+        color: var(--text-soft);
+    }
+    .tag-video {
+        background: var(--brand-primary);
+        color: #fff;
+        border-radius: 30px;
+        padding: 4px 12px;
+        font-size: 12px;
+    }
+    /* ===== 相关资讯 ===== */
+    .news-section {
+        background: transparent;
+    }
+    .news-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 32px;
+        grid-auto-rows: 1fr;
+    }
+    .news-card {
+        background: var(--card-bg);
+        backdrop-filter: blur(8px);
+        border-radius: var(--radius-xl);
+        border: 1px solid var(--card-border);
+        padding: 28px 28px 24px;
+        box-shadow: var(--shadow-card);
+        transition: var(--transition);
+        display: flex;
+        flex-direction: column;
+        min-height: 320px;
+    }
+    .news-card:hover {
+        transform: translateY(-8px);
+        box-shadow: var(--shadow-hover);
+        border-color: rgba(217, 97, 76, 0.18);
+    }
+    .news-date {
+        font-size: 13px;
+        color: var(--brand-primary);
+        opacity: 0.85;
+        margin-bottom: 14px;
+        font-weight: 500;
+    }
+    .news-title {
+        font-size: 17px;
+        font-weight: 700;
+        color: var(--text-main);
+        line-height: 1.5;
+        display: -webkit-box;
+        -webkit-line-clamp: 2;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+        min-height: 51px;
+        margin-bottom: 12px;
+    }
+    .news-excerpt {
+        font-size: 14px;
+        color: var(--text-soft);
+        line-height: 1.75;
+        display: -webkit-box;
+        -webkit-line-clamp: 2;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+        margin-bottom: 20px;
+    }
+    .news-link {
+        margin-top: auto;
+        display: inline-flex;
+        align-items: center;
+        gap: 4px;
+        font-size: 14px;
+        color: var(--text-light);
+        text-decoration: none;
+        transition: var(--transition);
+    }
+    .news-link:hover {
+        color: var(--brand-primary);
+        gap: 8px;
+    }
+    /* ===== FAQ ===== */
+    .faq-section {
+        background: rgba(255, 255, 255, 0.3);
+        border-top: 1px solid rgba(255, 255, 255, 0.5);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.5);
+    }
+    .faq-list {
+        max-width: 860px;
+        margin: 0 auto;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+    .faq-card {
+        background: var(--card-bg);
+        backdrop-filter: blur(10px);
+        border-radius: var(--radius-xl);
+        border: 1px solid var(--card-border);
+        box-shadow: var(--shadow-card);
+        overflow: hidden;
+        transition: var(--transition);
+    }
+    .faq-card:hover {
+        box-shadow: var(--shadow-hover);
+        border-color: rgba(217, 97, 76, 0.15);
+    }
+    .faq-question {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        padding: 24px 32px;
+        cursor: pointer;
+        user-select: none;
+        transition: background 0.3s;
+    }
+    .faq-question:hover {
+        background: rgba(217, 97, 76, 0.04);
+    }
+    .faq-question i {
+        font-size: 20px;
+        color: var(--brand-primary);
+        flex-shrink: 0;
+    }
+    .faq-question-text {
+        font-size: 17px;
+        font-weight: 700;
+        color: var(--brand-secondary);
+        line-height: 1.4;
+        flex: 1;
+    }
+    .faq-toggle-icon {
+        flex-shrink: 0;
+        width: 26px;
+        height: 26px;
+        border-radius: 50%;
+        background: rgba(217, 97, 76, 0.1);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: var(--brand-primary);
+        transition: transform 0.4s;
+        font-size: 14px;
+    }
+    .faq-card.active .faq-toggle-icon {
+        transform: rotate(45deg);
+        background: var(--brand-primary);
+        color: #fff;
+    }
+    .faq-answer {
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.45s ease, padding 0.3s ease;
+        padding: 0 32px;
+    }
+    .faq-card.active .faq-answer {
+        max-height: 800px;
+        padding: 0 32px 28px;
+    }
+    .faq-answer ul {
+        list-style: none;
+        padding: 0;
+    }
+    .faq-answer li {
+        position: relative;
+        padding: 8px 0 8px 24px;
+        font-size: 15px;
+        line-height: 1.8;
+        color: var(--text-soft);
+        border-bottom: 1px dashed rgba(0, 0, 0, 0.05);
+    }
+    .faq-answer li:last-child {
+        border-bottom: none;
+    }
+    .faq-answer li::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        top: 18px;
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        background: var(--brand-accent);
+    }
+    /* ===== 评论模块 ===== */
+    .comment-section {
+        background: transparent;
+    }
+    .comment-wrapper {
+        display: flex;
+        gap: 40px;
+        align-items: flex-start;
+        background: var(--card-bg);
+        backdrop-filter: blur(10px);
+        border-radius: var(--radius-xl);
+        border: 1px solid var(--card-border);
+        box-shadow: var(--shadow-card);
+        padding: 40px;
+    }
+    .comment-form-area {
+        flex: 0 0 340px;
+    }
+    .comment-form-inner {
+        background: rgba(255, 255, 255, 0.6);
+        border-radius: var(--radius-xl);
+        padding: 28px;
+        border: 1px solid rgba(255, 255, 255, 0.6);
+    }
+    .comment-form-inner input,
+    .comment-form-inner textarea {
+        width: 100%;
+        border: 1px solid rgba(0, 0, 0, 0.06);
+        background: rgba(255, 255, 255, 0.9);
+        border-radius: 14px;
+        padding: 12px 16px;
+        font-size: 14px;
+        font-family: inherit;
+        color: var(--text-main);
+        transition: var(--transition);
+        margin-bottom: 14px;
+        resize: vertical;
+    }
+    .comment-form-inner input:focus,
+    .comment-form-inner textarea:focus {
+        outline: none;
+        border-color: var(--brand-primary);
+        box-shadow: 0 0 0 3px rgba(217, 97, 76, 0.1);
+    }
+    .comment-form-inner textarea {
+        min-height: 120px;
+    }
+    .comment-submit {
+        background: var(--brand-primary);
+        color: #fff;
+        border: none;
+        border-radius: 50px;
+        padding: 12px 32px;
+        font-size: 14px;
+        font-weight: 600;
+        cursor: pointer;
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        transition: var(--transition);
+        box-shadow: 0 6px 16px rgba(217, 97, 76, 0.25);
+    }
+    .comment-submit:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 10px 24px rgba(217, 97, 76, 0.32);
+    }
+    .comment-list-area {
+        flex: 1;
+    }
+    .comment-list {
+        max-height: 640px;
+        overflow-y: auto;
+        padding-right: 8px;
+        scroll-behavior: smooth;
+    }
+    .comment-list::-webkit-scrollbar {
+        width: 6px;
+    }
+    .comment-list::-webkit-scrollbar-track {
+        background: rgba(0, 0, 0, 0.03);
+        border-radius: 3px;
+    }
+    .comment-list::-webkit-scrollbar-thumb {
+        background: rgba(0, 0, 0, 0.1);
+        border-radius: 3px;
+    }
+    .comment-item {
+        background: rgba(255, 255, 255, 0.65);
+        border-radius: 20px;
+        padding: 20px 24px;
+        margin-bottom: 16px;
+        border: 1px solid rgba(255, 255, 255, 0.7);
+        transition: var(--transition);
+        animation: fadeInUp 0.5s ease both;
+    }
+    .comment-item:hover {
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.05);
+        transform: translateY(-2px);
+    }
+    .comment-head {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin-bottom: 10px;
+    }
+    .comment-avatar {
+        width: 36px;
+        height: 36px;
+        border-radius: 50%;
+        background: linear-gradient(135deg, var(--brand-primary), var(--brand-accent));
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #fff;
+        font-size: 14px;
+        font-weight: 600;
+        flex-shrink: 0;
+    }
+    .comment-author {
+        font-weight: 600;
+        font-size: 14px;
+        color: var(--text-main);
+    }
+    .comment-date {
+        margin-left: auto;
+        font-size: 12px;
+        color: var(--text-light);
+    }
+    .comment-tag {
+        display: inline-flex;
+        align-items: center;
+        gap: 4px;
+        font-size: 12px;
+        background: rgba(217, 97, 76, 0.08);
+        color: var(--brand-primary);
+        border-radius: 30px;
+        padding: 3px 12px;
+        margin-bottom: 8px;
+    }
+    .comment-text {
+        font-size: 15px;
+        color: var(--text-soft);
+        line-height: 1.8;
+        margin-bottom: 12px;
+    }
+    .comment-footer {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-size: 13px;
+        color: var(--text-light);
+    }
+    .comment-reply-btn {
+        cursor: pointer;
+        transition: color 0.3s;
+    }
+    .comment-reply-btn:hover {
+        color: var(--brand-primary);
+    }
+    .comment-actions {
+        display: flex;
+        gap: 16px;
+    }
+    .comment-actions span {
+        display: flex;
+        align-items: center;
+        gap: 4px;
+        cursor: pointer;
+        transition: color 0.3s;
+    }
+    .comment-actions span:hover {
+        color: var(--brand-primary);
+    }
+    .comment-list-footer {
+        text-align: center;
+        padding: 20px 0 10px;
+        color: var(--text-light);
+        font-size: 13px;
+    }
+    .comment-list-footer .arrow {
+        display: block;
+        font-size: 18px;
+        margin-top: 4px;
+        animation: bounceDown 1.5s infinite;
+    }
+    @keyframes bounceDown {
+        0%,
+        100% {
+            transform: translateY(0);
+        }
+        50% {
+            transform: translateY(6px);
+        }
+    }
+    /* ===== 页脚 ===== */
+    .site-footer {
+        background: rgba(40, 44, 52, 0.92);
+        backdrop-filter: blur(10px);
+        color: rgba(255, 255, 255, 0.7);
+        padding: 40px 0;
+        text-align: center;
+        border-top: 3px solid rgba(217, 97, 76, 0.3);
+    }
+    .footer-inner {
+        max-width: var(--safe-width);
+        margin: 0 auto;
+        padding: 0 24px;
+        font-size: 14px;
+        line-height: 1.9;
+    }
+    .footer-inner a {
+        color: var(--brand-accent);
+        text-decoration: none;
+    }
+    /* ===== 动画 ===== */
+    @keyframes fadeInUp {
+        from {
+            opacity: 0;
+            transform: translateY(24px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+    /* ===== 响应式 ===== */
+    @media (max-width: 992px) {
+        .advantage-grid,
+        .video-grid,
+        .news-grid {
+            grid-template-columns: repeat(2, 1fr);
+        }
+        .hero-inner {
+            flex-direction: column;
+            padding-top: 80px;
+            gap: 40px;
+        }
+        .hero-left {
+            padding-bottom: 0;
+            text-align: center;
+        }
+        .hero-desc {
+            margin: 0 auto 28px;
+        }
+        .hero-tags {
+            justify-content: center;
+        }
+        .hero-btns {
+            justify-content: center;
+        }
+        .monitor {
+            max-width: 100%;
+        }
+        .comment-wrapper {
+            flex-direction: column;
+        }
+        .comment-form-area {
+            flex: 1 1 100%;
+            width: 100%;
+        }
+        .comment-list-area {
+            flex: 1 1 100%;
+            width: 100%;
+        }
+        .nav-menu {
+            display: none;
+            flex-direction: column;
+            position: absolute;
+            top: 64px;
+            right: 24px;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(16px);
+            border-radius: 16px;
+            padding: 20px;
+            margin: 0;
+            box-shadow: 0 16px 40px rgba(0, 0, 0, 0.1);
+            gap: 16px;
+            min-width: 180px;
+        }
+        .nav-menu.open {
+            display: flex;
+        }
+        .nav-toggle {
+            display: block;
+        }
+    }
+    @media (max-width: 640px) {
+        .section {
+            padding: 60px 0;
+        }
+        .advantage-grid,
+        .video-grid,
+        .news-grid {
+            grid-template-columns: 1fr;
+        }
+        .hero {
+            height: auto;
+            min-height: auto;
+            padding: 100px 0 60px;
+        }
+        .monitor-body {
+            flex-direction: column;
+            padding: 24px;
+        }
+        .monitor-data {
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        .comment-wrapper {
+            padding: 20px;
+        }
+        .comment-list {
+            max-height: 520px;
+        }
+        .faq-question {
+            padding: 18px 20px;
+        }
+        .faq-answer {
+            padding: 0 20px;
+        }
+        .faq-card.active .faq-answer {
+            padding: 0 20px 20px;
+        }
+    }
+</style>
+</head>
+<body>
+    <!-- 滚动进度条 -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+    <!-- ===== 固定导航栏 ===== -->
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="#" class="logo" aria-label="天涯旧事 logo">
+                <svg class="logo-icon" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="1" y="1" width="34" height="34" rx="9" stroke="#D9614C" stroke-width="2.2" />
+                    <path d="M8 22C11 17 14 24 18 18C22 12 26 20 28 15" stroke="#D9614C" stroke-width="2.2" stroke-linecap="round" />
+                    <circle cx="26" cy="13" r="2.5" fill="#F4A261" />
+                    <path d="M12 26C15 25 18 25 24 26" stroke="#28527A" stroke-width="1.6" stroke-linecap="round" />
+                </svg>
+                <span class="logo-text">天涯旧事</span>
+            </a>
+            <nav aria-label="主导航">
+                <button class="nav-toggle" aria-label="打开菜单" onclick="this.nextElementSibling.classList.toggle('open')">
+                    <span></span><span></span><span></span>
+                </button>
+                <ul class="nav-menu" style="margin:0;padding:0;">
+                    <li><a href="#section-advantage">核心优势</a></li>
+                    <li><a href="#section-video">精选视频</a></li>
+                    <li><a href="#section-news">相关资讯</a></li>
+                    <li><a href="#section-faq">常见问题</a></li>
+                    <li><a href="#section-comment">评论留言</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <!-- ===== 首屏Banner ===== -->
+        <section id="section-banner" class="hero" aria-label="天涯论坛最著名十大贴首屏">
+            <div class="hero-inner">
+                <div class="hero-left">
+                    <div class="hero-badge">
+                        <span class="arrow-icon">➡</span> 热门盘点 · 经典永流传
+                    </div>
+                    <h1 class="hero-title">天涯论坛最著名十大贴</h1>
+                    <p class="hero-desc">纵观天涯社区二十载精华，盘点那些创造过流量奇迹的经典神贴。从奇人异事到社会话题，每一篇都是一段网络记忆。</p>
+                    <div class="hero-tags">
+                        <span class="hero-tag">经典热帖</span>
+                        <span class="hero-tag">年代记忆</span>
+                        <span class="hero-tag">全网盘点</span>
+                        <span class="hero-tag">一键收藏</span>
+                    </div>
+                    <div class="hero-btns">
+                        <a href="#section-video" class="btn-primary">🎬 开始回顾</a>
+                        <a href="#section-advantage" class="btn-secondary">📊 热门排行</a>
+                    </div>
+                </div>
+                <div class="hero-right">
+                    <div class="monitor" aria-label="天涯神贴数据窗">
+                        <div class="monitor-top">
+                            <span class="monitor-dot"></span><span class="monitor-dot"></span><span class="monitor-dot"></span>
+                            <span class="monitor-url">www.tianya-lengend.top</span>
+                        </div>
+                        <div class="monitor-body">
+                            <div class="monitor-app">
+                                <div class="monitor-app-icon">📁</div>
+                                <span class="monitor-app-name">天涯神贴库</span>
+                            </div>
+                            <div class="monitor-gauge">
+                                <svg width="150" height="150" viewBox="0 0 160 160" role="img" aria-label="热度90分">
+                                    <circle cx="80" cy="80" r="66" fill="none" stroke="rgba(0,0,0,0.06)" stroke-width="12" />
+                                    <circle cx="80" cy="80" r="66" fill="none" stroke="#D9614C" stroke-width="12" stroke-linecap="round" stroke-dasharray="385 428" stroke-dashoffset="15" transform="rotate(-90 80 80)" />
+                                    <text x="80" y="80" text-anchor="middle" dominant-baseline="central" font-size="34" font-weight="800" fill="#2B2B2B">90</text>
+                                </svg>
+                            </div>
+                            <div class="monitor-data">
+                                <div class="monitor-data-item"><span class="monitor-data-label">总浏览</span><span class="monitor-data-value">2.3亿</span></div>
+                                <div class="monitor-data-item"><span class="monitor-data-label">总回帖</span><span class="monitor-data-value">780万</span></div>
+                                <div class="monitor-data-item"><span class="monitor-data-label">平均帖龄</span><span class="monitor-data-value">12.5年</span></div>
+                                <div class="monitor-data-item"><span class="monitor-data-label">热度峰值</span><span class="monitor-data-value">98.7</span></div>
+                                <div class="monitor-data-item"><span class="monitor-data-label">文化影响</span><span class="monitor-data-value">破圈级</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- ===== 核心优势 ===== -->
+        <section id="section-advantage" class="section advantage-section" aria-label="核心优势">
+            <div class="container">
+                <div class="section-header">
+                    <h2>为什么选择我们</h2>
+                    <p class="subtitle">从海量天涯帖子中精选最值得重温的十大神贴，为你打造一站式怀旧体验</p>
+                </div>
+                <div class="advantage-grid">
+                    <!-- 卡片1 -->
+                    <article class="advantage-card">
+                        <div class="advantage-icon">
+                            <svg viewBox="0 0 32 32"><path d="M16 4l10 5-10 5-10-5 10-5zM6 19l10 5 10-5M6 14l10 5 10-5"/></svg>
+                        </div>
+                        <h3 class="advantage-title">深度盘点</h3>
+                        <p class="advantage-desc">基于天涯社区历史数据，筛选出最具代表性与影响力的十大神贴，还原经典。</p>
+                    </article>
+                    <!-- 卡片2 -->
+                    <article class="advantage-card">
+                        <div class="advantage-icon">
+                            <svg viewBox="0 0 32 32"><path d="M16 3C9 3 3 9 3 16h3a10 10 0 0113-8v5l8-6-8-6v5z"/></svg>
+                        </div>
+                        <h3 class="advantage-title">真实还原</h3>
+                        <p class="advantage-desc">整理原帖关键章节与评论高光，确保每一条信息都忠实于原始内容。</p>
+                    </article>
+                    <!-- 卡片3 -->
+                    <article class="advantage-card">
+                        <div class="advantage-icon">
+                            <svg viewBox="0 0 32 32"><path d="M8 4h16v4H8zM6 12h20v4H6zM10 20h12v4H10zM4 28h24v4H4z"/></svg>
+                        </div>
+                        <h3 class="advantage-title">年代档案</h3>
+                        <p class="advantage-desc">跨越从2000年代至2020年代的帖子时间轴，见证中国网络文化变迁。</p>
+                    </article>
+                    <!-- 卡片4 -->
+                    <article class="advantage-card">
+                        <div class="advantage-icon">
+                            <svg viewBox="0 0 32 32"><path d="M16 6l2.5 6 6.5.5-5 4 1.5 6.5-5.5-3.5-5.5 3.5L11 16.5l-5-4 6.5-.5z"/></svg>
+                        </div>
+                        <h3 class="advantage-title">文化解读</h3>
+                        <p class="advantage-desc">从社会学角度分析每一篇神贴背后的时代语境与大众心理。</p>
+                    </article>
+                    <!-- 卡片5 -->
+                    <article class="advantage-card">
+                        <div class="advantage-icon">
+                            <svg viewBox="0 0 32 32"><path d="M12 10l-8 6 8 6V10zM20 10l8 6-8 6V10z"/></svg>
+                        </div>
+                        <h3 class="advantage-title">一键追忆</h3>
+                        <p class="advantage-desc">提供精准的搜索与筛选工具，让你迅速找到记忆中的那篇热帖。</p>
+                    </article>
+                    <!-- 卡片6 -->
+                    <article class="advantage-card">
+                        <div class="advantage-icon">
+                            <svg viewBox="0 0 32 32"><path d="M16 4l3 7 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"/></svg>
+                        </div>
+                        <h3 class="advantage-title">持续更新</h3>
+                        <p class="advantage-desc">紧跟天涯社区最新动态，及时补充新晋热门神贴，永不落伍。</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <!-- ===== 精选视频 ===== -->
+        <section id="section-video" class="section video-section" aria-label="精选视频">
+            <div class="container">
+                <div class="section-header">
+                    <h2>精选神贴<span class="video-highlight">视频合集</span></h2>
+                    <p class="subtitle">用视频的方式，带你快速重温那些传奇天涯热帖的高光时刻</p>
+                </div>
+                <div class="video-grid">
+                    <!-- 视频卡片1 -->
+                    <article class="video-card">
+                        <div class="video-thumbnail" style="background:linear-gradient(135deg,#28527A 0%,#1E3A56 100%);">
+                            <span class="video-cat-tag">📺 热门排行</span>
+                            <div class="play-btn"><svg viewBox="0 0 20 20"><path d="M5 3l12 7-12 7z"/></svg></div>
+                            <span class="video-duration">12:36</span>
+                        </div>
+                        <div class="video-info">
+                            <h3 class="video-title">天涯十大神贴排行榜TOP10</h3>
+                            <p class="video-desc">深度盘点天涯社区成立以来最具影响力的十篇神贴，重温经典。</p>
+                            <div class="video-meta"><span>👁 128万</span><span>👍 2.3万</span></div>
+                            <div class="video-tags"><span class="tag-video">热帖排行</span><span class="tag">2026</span></div>
+                        </div>
+                    </article>
+                    <!-- 视频卡片2 -->
+                    <article class="video-card">
+                        <div class="video-thumbnail" style="background:linear-gradient(135deg,#D9614C 0%,#B44A32 100%);">
+                            <span class="video-cat-tag">📺 怀旧专题</span>
+                            <div class="play-btn"><svg viewBox="0 0 20 20"><path d="M5 3l12 7-12 7z"/></svg></div>
+                            <span class="video-duration">08:42</span>
+                        </div>
+                        <div class="video-info">
+                            <h3 class="video-title">那年那帖：回忆天涯黄金年代</h3>
+                            <p class="video-desc">回顾2008年至2012年天涯社区最辉煌的岁月与那些经典帖子。</p>
+                            <div class="video-meta"><span>👁 86万</span><span>👍 1.8万</span></div>
+                            <div class="video-tags"><span class="tag">怀旧</span><span class="tag">黄金年代</span></div>
+                        </div>
+                    </article>
+                    <!-- 视频卡片3 -->
+                    <article class="video-card">
+                        <div class="video-thumbnail" style="background:linear-gradient(135deg,#F4A261 0%,#C67A36 100%);">
+                            <span class="video-cat-tag">📺 纪实档案</span>
+                            <div class="play-btn"><svg viewBox="0 0 20 20"><path d="M5 3l12 7-12 7z"/></svg></div>
+                            <span class="video-duration">15:20</span>
+                        </div>
+                        <div class="video-info">
+                            <h3 class="video-title">传销日记：一位天涯楼主的8天8夜</h3>
+                            <p class="video-desc">还原天涯著名热帖《女友拉我入传销》的惊险故事与网友围观盛况。</p>
+                            <div class="video-meta"><span>👁 96万</span><span>👍 2.1万</span></div>
+                            <div class="video-tags"><span class="tag-video">真实故事</span><span class="tag">社会</span></div>
+                        </div>
+                    </article>
+                    <!-- 视频卡片4 -->
+                    <article class="video-card">
+                        <div class="video-thumbnail" style="background:linear-gradient(135deg,#6C9A8B 0%,#3D6B5D 100%);">
+                            <span class="video-cat-tag">📺 情感共鸣</span>
+                            <div class="play-btn"><svg viewBox="0 0 20 20"><path d="M5 3l12 7-12 7z"/></svg></div>
+                            <span class="video-duration">10:15</span>
+                        </div>
+                        <div class="video-info">
+                            <h3 class="video-title">穿越回1997：神贴为何看哭千万人</h3>
+                            <p class="video-desc">解析天涯最催泪穿越神贴《我要回到1997年了》的感人密码。</p>
+                            <div class="video-meta"><span>👁 110万</span><span>👍 3.2万</span></div>
+                            <div class="video-tags"><span class="tag">情感</span><span class="tag-video">催泪</span></div>
+                        </div>
+                    </article>
+                    <!-- 视频卡片5 -->
+                    <article class="video-card">
+                        <div class="video-thumbnail" style="background:linear-gradient(135deg,#4A6FA5 0%,#2B4A73 100%);">
+                            <span class="video-cat-tag">📺 文学IP</span>
+                            <div class="play-btn"><svg viewBox="0 0 20 20"><path d="M5 3l12 7-12 7z"/></svg></div>
+                            <span class="video-duration">18:08</span>
+                        </div>
+                        <div class="video-info">
+                            <h3 class="video-title">孔二狗与《黑道风云20年》的走红之路</h3>
+                            <p class="video-desc">从天涯连载到出版成书，复盘孔二狗黑道小说的传奇之路。</p>
+                            <div class="video-meta"><span>👁 75万</span><span>👍 1.5万</span></div>
+                            <div class="video-tags"><span class="tag">文学</span><span class="tag">孔二狗</span></div>
+                        </div>
+                    </article>
+                    <!-- 视频卡片6 -->
+                    <article class="video-card">
+                        <div class="video-thumbnail" style="background:linear-gradient(135deg,#8A79A6 0%,#5E4E7D 100%);">
+                            <span class="video-cat-tag">📺 情感解析</span>
+                            <div class="play-btn"><svg viewBox="0 0 20 20"><path d="M5 3l12 7-12 7z"/></svg></div>
+                            <span class="video-duration">09:30</span>
+                        </div>
+                        <div class="video-info">
+                            <h3 class="video-title">《没有钱我们能爱多久》神贴深度解读</h3>
+                            <p class="video-desc">从天涯经典情感贴看当代爱情与物质关系的现实碰撞与思考。</p>
+                            <div class="video-meta"><span>👁 63万</span><span>👍 9.2万</span></div>
+                            <div class="video-tags"><span class="tag-video">爱情</span><span class="tag">现实</span></div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <!-- ===== 相关资讯 ===== -->
+        <section id="section-news" class="section news-section" aria-label="相关资讯">
+            <div class="container">
+                <div class="section-header">
+                    <h2>相关资讯</h2>
+                    <p class="subtitle">关于天涯社区与经典神贴的最新动态和深度报道</p>
+                    <div class="divider"></div>
+                </div>
+                <div class="news-grid">
+                    <!-- 资讯1 -->
+                    <article class="news-card">
+                        <div class="news-date">2026-06-12</div>
+                        <h3 class="news-title">天涯社区宣布转型 经典神贴面临永久删除</h3>
+                        <p class="news-excerpt">天涯论坛官方公告称，因服务器升级调整，部分历史神贴可能受到影响，网友呼吁及时备份。</p>
+                        <a href="#" class="news-link">查看详情 →</a>
+                    </article>
+                    <!-- 资讯2 -->
+                    <article class="news-card">
+                        <div class="news-date">2026-06-08</div>
+                        <h3 class="news-title">十大神贴盘点引发全网怀旧潮</h3>
+                        <p class="news-excerpt">一份天涯十大神贴清单在微博、小红书等平台被大量转发，无数网友感叹"我的青春回来了"。</p>
+                        <a href="#" class="news-link">查看详情 →</a>
+                    </article>
+                    <!-- 资讯3 -->
+                    <article class="news-card">
+                        <div class="news-date">2026-05-28</div>
+                        <h3 class="news-title">那些年我们一起追过的天涯热帖现在怎么样了</h3>
+                        <p class="news-excerpt">记者跟踪调查多篇天涯知名神贴的后续发展：有人成名，有人消失，有人仍在更新。</p>
+                        <a href="#" class="news-link">查看详情 →</a>
+                    </article>
+                    <!-- 资讯4 -->
+                    <article class="news-card">
+                        <div class="news-date">2026-05-22</div>
+                        <h3 class="news-title">从天涯神贴看中国互联网20年变迁</h3>
+                        <p class="news-excerpt">从BBS到短视频，从图文到直播，天涯神贴的兴衰折射出中国互联网内容形态的演进轨迹。</p>
+                        <a href="#" class="news-link">查看详情 →</a>
+                    </article>
+                    <!-- 资讯5 -->
+                    <article class="news-card">
+                        <div class="news-date">2026-05-17</div>
+                        <h3 class="news-title">网友自发整理天涯神贴合集 大量珍贵内容被保存</h3>
+                        <p class="news-excerpt">多位热心网友自发行动，将天涯经典神贴备份至独立站点，以防珍贵内容随平台调整而丢失。</p>
+                        <a href="#" class="news-link">查看详情 →</a>
+                    </article>
+                    <!-- 资讯6 -->
+                    <article class="news-card">
+                        <div class="news-date">2026-05-10</div>
+                        <h3 class="news-title">神贴版权引热议 天涯内容归属该如何界定</h3>
+                        <p class="news-excerpt">随着神贴合集在各大平台传播，版权争议浮现：楼主授权平台传播，还是平台拥有内容所有权？</p>
+                        <a href="#" class="news-link">查看详情 →</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <!-- ===== 常见问题FAQ ===== -->
+        <section id="section-faq" class="section faq-section" aria-label="常见问题">
+            <div class="container">
+                <div class="section-header">
+                    <h2>天涯神贴·常见问答</h2>
+                    <p class="subtitle">关于天涯论坛最著名十大贴的具体内容与背后的故事</p>
+                    <div class="divider"></div>
+                </div>
+                <div class="faq-list">
+                    <!-- FAQ 1 -->
+                    <div class="faq-card active">
+                        <div class="faq-question" role="button" tabindex="0" aria-expanded="true">
+                            <i class="fas fa-question-circle"></i>
+                            <span class="faq-question-text">天涯著名神贴《女友拉我入传销8天8夜》讲述了一段怎样的经历？</span>
+                            <span class="faq-toggle-icon">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <ul>
+                                <li>帖子以第一人称记录了楼主被女友带入传销组织后的8天8夜惊险经历。</li>
+                                <li>细致描写了传销组织的日常生活、洗脑话术及对人员的精神控制手段。</li>
+                                <li>楼主的心理变化从信任到怀疑，再到最终设计逃离，情节跌宕起伏。</li>
+                                <li>帖子发布后引发大量网友围观和讨论，成为天涯最有名的"防传销"教材之一。</li>
+                                <li>有网友表示，该帖对传销的真实描写甚至引起了相关部门的关注。</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- FAQ 2 -->
+                    <div class="faq-card">
+                        <div class="faq-question" role="button" tabindex="0" aria-expanded="false">
+                            <i class="fas fa-question-circle"></i>
+                            <span class="faq-question-text">天涯神贴《我要回到1997年了，真舍不得你们》为何能成为经典？</span>
+                            <span class="faq-toggle-icon">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <ul>
+                                <li>该帖采用"未来人告别"的创意设定，天涯楼主称即将穿越回1997年。</li>
+                                <li>大量网友在评论区留言，请楼主给过去的自己带话，形成一股"树洞"风潮。</li>
+                                <li>留言内容涵盖人生遗憾、亲人告别、爱情回忆等，极具情感冲击力。</li>
+                                <li>帖子被广泛转载后，衍生出大量模仿文本，成为中文互联网"穿越体"的开山之作之一。</li>
+                                <li>它反映了千千万万普通网民对青春岁月的集体怀念与精神寄托。</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- FAQ 3 -->
+                    <div class="faq-card">
+                        <div class="faq-question" role="button" tabindex="0" aria-expanded="false">
+                            <i class="fas fa-question-circle"></i>
+                            <span class="faq-question-text">《黑道风云20年》的作者孔二狗是如何在天涯走红的？</span>
+                            <span class="faq-toggle-icon">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <ul>
+                                <li>孔二狗以编年体方式在天涯连载其黑道题材长帖，文字粗粝但真实感极强。</li>
+                                <li>帖子通过大量生活细节和底层人物命运的描写，迅速吸引了大批忠实读者。</li>
+                                <li>他的叙事手法类似文学创作，但自称"非虚构"，这种模糊感反而增强了传播力。</li>
+                                <li>连载结束后成功出版成书，并被改编为影视剧，成为天涯IP商业化的标杆案例。</li>
+                                <li>孔二狗的走红带动了天涯"纪实小说"类帖子的创作风潮。</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- FAQ 4 -->
+                    <div class="faq-card">
+                        <div class="faq-question" role="button" tabindex="0" aria-expanded="false">
+                            <i class="fas fa-question-circle"></i>
+                            <span class="faq-question-text">天涯上《中国足球是不是真的没救了》引发了哪些讨论？</span>
+                            <span class="faq-toggle-icon">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <ul>
+                                <li>帖子直指中国足球管理体制中的种种积弊，分析问题透彻犀利。</li>
+                                <li>网友在回复中对比日韩青少年足球培养体系，讨论青训缺失的根源。</li>
+                                <li>关于职业联赛资本乱象、足协管办不分等话题引发深水区讨论。</li>
+                                <li>帖子多次在国内足球遭遇惨败后被网友翻出置顶，成为"神预言"贴。</li>
+                                <li>媒体多次引用该帖观点，将其视为中国民间足球舆论的代表性声音。</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- FAQ 5 -->
+                    <div class="faq-card">
+                        <div class="faq-question" role="button" tabindex="0" aria-expanded="false">
+                            <i class="fas fa-question-circle"></i>
+                            <span class="faq-question-text">情感神贴《没有钱，我们能爱多久》的核心观点是什么？</span>
+                            <span class="faq-toggle-icon">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <ul>
+                                <li>楼主以自己的恋爱经历为主线，讲述金钱问题如何逐渐侵蚀两人之间的感情。</li>
+                                <li>列举了结婚彩礼、租房开销、日常消费等多组真实矛盾场景。</li>
+                                <li>帖子引发站内大讨论，有网友认为"爱情至上"，也有网友认为"贫贱夫妻百事哀"。</li>
+                                <li>后续"恋爱成本""婚姻经济账"这类衍生话题被长期讨论。</li>
+                                <li>最终楼主给出的答案是：爱情需要物质基础，但两人共同奋斗比单方面索取更重要。</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- FAQ 6 -->
+                    <div class="faq-card">
+                        <div class="faq-question" role="button" tabindex="0" aria-expanded="false">
+                            <i class="fas fa-question-circle"></i>
+                            <span class="faq-question-text">天涯社区有哪些令人难忘的"神贴文化"现象？</span>
+                            <span class="faq-toggle-icon">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <ul>
+                                <li>天涯开创了"楼主写故事，网友护楼主"的高黏性版聊互动模式。</li>
+                                <li>"天涯观光团"是指外站引用帖子后，大批新用户涌入回看评论，形成围观效应。</li>
+                                <li>从天涯发酵的社会热点事件众多，故有"得天涯者得天下"的说法流传。</li>
+                                <li>天涯神贴普遍文字篇幅长、细节丰满、情感真挚，区别于碎片化内容。</li>
+                                <li>作为BBS时代的文化标本，天涯见证了中文互联网从社群时代向算法时代的变迁。</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- ===== 评论留言 ===== -->
+        <section id="section-comment" class="section comment-section" aria-label="评论留言">
+            <div class="container">
+                <div class="section-header">
+                    <h2>网友评论</h2>
+                    <p class="subtitle">看看大家如何评价这些天涯经典神贴</p>
+                    <div class="divider"></div>
+                </div>
+                <div class="comment-wrapper">
+                    <!-- 左侧发布留言区 -->
+                    <div class="comment-form-area">
+                        <div class="comment-form-inner">
+                            <input type="text" placeholder="你的昵称" maxlength="20" aria-label="昵称" id="commentNickname">
+                            <textarea placeholder="写下你对本站剧集、功能的看法与建议..." aria-label="留言内容" id="commentContent"></textarea>
+                            <button class="comment-submit" onclick="submitComment()">↑ 发布留言</button>
+                        </div>
+                    </div>
+                    <!-- 右侧历史评论列表 -->
+                    <div class="comment-list-area">
+                        <div class="comment-list" id="commentList">
+                            <!-- JS 动态渲染 -->
+                        </div>
+                        <div class="comment-list-footer">
+                            向下滑动查看更多留言
+                            <span class="arrow">↓</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- ===== 页脚 ===== -->
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <p>© 2026 天涯旧事 · www.17c.com.站</p>
+            <p style="margin-top:8px;">本站仅作文化记忆整理与分享，内容归属原发帖人。如有版权问题请联系处理。</p>
+        </div>
+    </footer>
+    <!-- ===== 结构化数据 JSON-LD ===== -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [{
+            "@type": "Question",
+            "name": "天涯著名神贴《女友拉我入传销8天8夜》讲述了一段怎样的经历？",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "帖子以第一人称记录了楼主被女友带入传销组织后的8天8夜惊险经历。细致描写了传销组织的日常生活、洗脑话术及对人员的精神控制手段。楼主的心理变化从信任到怀疑，再到最终设计逃离，情节跌宕起伏。帖子发布后引发大量网友围观和讨论，成为天涯最有名的'防传销'教材之一。有网友表示，该帖对传销的真实描写甚至引起了相关部门的关注。"
+            }
+        }, {
+            "@type": "Question",
+            "name": "天涯神贴《我要回到1997年了，真舍不得你们》为何能成为经典？",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "该帖采用'未来人告别'的创意设定，天涯楼主称即将穿越回1997年。大量网友在评论区留言，请楼主给过去的自己带话，形成一股'树洞'风潮。留言内容涵盖人生遗憾、亲人告别、爱情回忆等，极具情感冲击力。帖子被广泛转载后，衍生出大量模仿文本，成为中文互联网'穿越体'的开山之作之一。它反映了千千万万普通网民对青春岁月的集体怀念与精神寄托。"
+            }
+        }, {
+            "@type": "Question",
+            "name": "《黑道风云20年》的作者孔二狗是如何在天涯走红的？",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "孔二狗以编年体方式在天涯连载其黑道题材长帖，文字粗粝但真实感极强。帖子通过大量生活细节和底层人物命运的描写，迅速吸引了大批忠实读者。他的叙事手法类似文学创作，但自称'非虚构'，这种模糊感反而增强了传播力。连载结束后成功出版成书，并被改编为影视剧，成为天涯IP商业化的标杆案例。孔二狗的走红带动了天涯'纪实小说'类帖子的创作风潮。"
+            }
+        }, {
+            "@type": "Question",
+            "name": "天涯上《中国足球是不是真的没救了》引发了哪些讨论？",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "帖子直指中国足球管理体制中的种种积弊，分析问题透彻犀利。网友在回复中对比日韩青少年足球培养体系，讨论青训缺失的根源。关于职业联赛资本乱象、足协管办不分等话题引发深水区讨论。帖子多次在国内足球遭遇惨败后被网友翻出置顶，成为'神预言'贴。媒体多次引用该帖观点，将其视为中国民间足球舆论的代表性声音。"
+            }
+        }, {
+            "@type": "Question",
+            "name": "情感神贴《没有钱，我们能爱多久》的核心观点是什么？",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "楼主以自己的恋爱经历为主线，讲述金钱问题如何逐渐侵蚀两人之间的感情。列举了结婚彩礼、租房开销、日常消费等多组真实矛盾场景。帖子引发站内大讨论，有网友认为'爱情至上'，也有网友认为'贫贱夫妻百事哀'。后续'恋爱成本''婚姻经济账'这类衍生话题被长期讨论。最终楼主给出的答案是：爱情需要物质基础，但两人共同奋斗比单方面索取更重要。"
+            }
+        }, {
+            "@type": "Question",
+            "name": "天涯社区有哪些令人难忘的'神贴文化'现象？",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "天涯开创了'楼主写故事，网友护楼主'的高黏性版聊互动模式。'天涯观光团'是指外站引用帖子后，大批新用户涌入回看评论，形成围观效应。从天涯发酵的社会热点事件众多，故有'得天涯者得天下'的说法流传。天涯神贴普遍文字篇幅长、细节丰满、情感真挚，区别于碎片化内容。作为BBS时代的文化标本，天涯见证了中文互联网从社群时代向算法时代的变迁。"
+            }
+        }]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "VideoObject",
+        "name": "www.17c.com.视频合集",
+        "description": "盘点天涯十大神贴、传销8天8夜、回到1997、黑道风云20年等经典内容解说视频。",
+        "thumbnailUrl": "https://www.tianyalegend.top/thumbnail.jpg",
+        "uploadDate": "2026-06-01",
+        "publisher": {
+            "@type": "Organization",
+            "name": "天涯旧事"
+        },
+        "hasPart": [{
+            "@type": "Clip",
+            "name": "天涯十大神贴排行榜TOP10",
+            "startOffset": 0,
+            "endOffset": 756
+        }, {
+            "@type": "Clip",
+            "name": "传销日记：一位天涯楼主的8天8夜",
+            "startOffset": 756,
+            "endOffset": 1692
+        }]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "从天涯神贴看中国互联网20年变迁",
+        "datePublished": "2026-05-22",
+        "dateModified": "2026-06-01",
+        "author": {
+            "@type": "Person",
+            "name": "天涯旧事编辑部"
+        },
+        "publisher": {
+            "@type": "Organization",
+            "name": "天涯旧事"
+        },
+        "articleSection": "相关资讯",
+        "articleBody": "从BBS到短视频，从图文到直播，天涯神贴的兴衰折射出中国互联网内容形态的演进轨迹。"
+    }
+    </script>
+    <script>
+        // ===== 滚动进度条 =====
+        const progressBar = document.getElementById('scrollProgress');
+        window.addEventListener('scroll', function() {
+            const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+            const docHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            const progress = (scrollTop / docHeight) * 100;
+            progressBar.style.width = progress + '%';
+        });
+        // ===== FAQ 手风琴 =====
+        document.querySelectorAll('.faq-card').forEach(card => {
+            const question = card.querySelector('.faq-question');
+            question.addEventListener('click', function() {
+                const isActive = card.classList.contains('active');
+                // 全部折叠
+                document.querySelectorAll('.faq-card').forEach(c => c.classList.remove('active'));
+                if (!isActive) {
+                    card.classList.add('active');
+                }
+            });
+            question.addEventListener('keydown', function(e) {
+                if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    question.click();
+                }
+            });
+        });
+        // ===== 评论数据 =====
+        const commentData = [{
+            author: '天涯过客',
+            avatarText: '涯',
+            tag: '热议',
+            tagIcon: '🔥',
+            text: '终于有人完整盘点天涯十大神贴了！当年追《传销8天》的时候真的紧张到不行。',
+            date: '2026-06-15 21:42',
+            like: 328,
+            reply: 12
+        }, {
+            author: '东海一叶',
+            avatarText: '海',
+            tag: '理性',
+            tagIcon: '⚖️',
+            text: '天涯真是时代的眼泪啊，现在的小孩都不知道BBS是什么了。',
+            date: '2026-06-15 18:07',
+            like: 256,
+            reply: 8
+        }, {
+            author: '南山南',
+            avatarText: '南',
+            tag: '热门',
+            tagIcon: '🔥',
+            text: '黑道风云20年我看了三遍，孔二狗写得太真实了。',
+            date: '2026-06-15 13:35',
+            like: 198,
+            reply: 3
+        }, {
+            author: '北巷清风',
+            avatarText: '北',
+            tag: '观点',
+            tagIcon: '💬',
+            text: '回到1997那个帖子我到现在还记得，当年那些留言太戳心了。',
+            date: '2026-06-14 22:10',
+            like: 342,
+            reply: 21
+        }, {
+            author: '长安旧梦',
+            avatarText: '安',
+            tag: '催更',
+            tagIcon: '📢',
+            text: '催更！希望继续更新更多天涯神贴，最好把原帖链接也放上来。',
+            date: '2026-06-14 16:58',
+            like: 45,
+            reply: 2
+        }, {
+            author: '江南烟雨',
+            avatarText: '江',
+            tag: '好评',
+            tagIcon: '👍',
+            text: '看到这些帖子题目，我的青春DNA动了。',
+            date: '2026-06-14 09:24',
+            like: 167,
+            reply: 4
+        }, {
+            author: '西风烈',
+            avatarText: '西',
+            tag: '讨论',
+            tagIcon: '💬',
+            text: '有些帖子现在看还是很有现实意义，比如足球那个。',
+            date: '2026-06-13 23:44',
+            like: 88,
+            reply: 9
+        }, {
+            author: '红尘客栈',
+            avatarText: '红',
+            tag: '精彩',
+            tagIcon: '✨',
+            text: '没有钱我们能爱多久，当年这个帖子让我哭了一晚上。',
+            date: '2026-06-13 20:15',
+            like: 431,
+            reply: 15
+        }, {
+            author: '青衫故人',
+            avatarText: '衫',
+            tag: '理性',
+            tagIcon: '⚖️',
+            text: '说实话，天涯神的不是帖子，是评论区那些素人讲故事的能力。',
+            date: '2026-06-13 12:30',
+            like: 289,
+            reply: 11
+        }, {
+            author: '煮酒论英雄',
+            avatarText: '酒',
+            tag: '建议',
+            tagIcon: '💡',
+            text: '建议加个按年份筛选的功能，想看2008-2012年的神贴。',
+            date: '2026-06-12 19:21',
+            like: 76,
+            reply: 3
+        }, {
+            author: '夜半听雨',
+            avatarText: '夜',
+            tag: '好评',
+            tagIcon: '👍',
+            text: '北漂在上海真的是纪实文学，好多细节我都有同感。',
+            date: '2026-06-12 14:08',
+            like: 203,
+            reply: 7
+        }, {
+            author: '江湖夜雨十年灯',
+            avatarText: '灯',
+            tag: '热门',
+            tagIcon: '🔥',
+            text: '画质好清晰，这些老帖子截图处理得很用心。',
+            date: '2026-06-12 10:55',
+            like: 34,
+            reply: 0
+        }, {
+            author: '浮生若梦',
+            avatarText: '梦',
+            tag: '催更',
+            tagIcon: '📢',
+            text: '期待出第二季，讲一讲天涯2020年以后的神贴。',
+            date: '2026-06-11 23:18',
+            like: 152,
+            reply: 6
+        }, {
+            author: '一蓑烟雨',
+            avatarText: '蓑',
+            tag: '热议',
+            tagIcon: '🔥',
+            text: '半夜刷到这个页面，我又把黑道风云重看了一遍。',
+            date: '2026-06-11 20:33',
+            like: 98,
+            reply: 2
+        }, {
+            author: '明月照沟渠',
+            avatarText: '月',
+            tag: '提问',
+            tagIcon: '❓',
+            text: '请问这些神贴现在还能在哪里看到原帖？',
+            date: '2026-06-11 15:46',
+            like: 22,
+            reply: 18
+        }, {
+            author: '故人叹',
+            avatarText: '故',
+            tag: '观点',
+            tagIcon: '💬',
+            text: '天涯关站传言好多年了，希望这些内容都能被保存下来。',
+            date: '2026-06-10 21:59',
+            like: 411,
+            reply: 24
+        }, {
+            author: '旧城以西',
+            avatarText: '西',
+            tag: '好评',
+            tagIcon: '👍',
+            text: '这个盘点把我想看的帖子都列出来了，果断收藏。',
+            date: '2026-06-10 17:22',
+            like: 87,
+            reply: 1
+        }, {
+            author: '南风知我意',
+            avatarText: '南',
+            tag: '情感',
+            tagIcon: '💖',
+            text: '回家那篇帖子当年看哭了，每年春运都会想起。',
+            date: '2026-06-10 11:47',
+            like: 276,
+            reply: 5
+        }, {
+            author: '吹梦到西洲',
+            avatarText: '吹',
+            tag: '讨论',
+            tagIcon: '💬',
+            text: '有些帖子内容其实挺幼稚的，但那就是当年的网络生态啊。',
+            date: '2026-06-09 22:15',
+            like: 64,
+            reply: 4
+        }, {
+            author: '茶凉了加满',
+            avatarText: '茶',
+            tag: '催更',
+            tagIcon: '📢',
+            text: '强烈推荐楼主再盘点一下天涯的灵异帖，也很精彩。',
+            date: '2026-06-09 16:31',
+            like: 143,
+            reply: 8
+        }, {
+            author: '断桥残雪',
+            avatarText: '雪',
+            tag: '好评',
+            tagIcon: '👍',
+            text: '我老婆就是当年在天涯认识的，感谢天涯神贴。',
+            date: '2026-06-09 09:05',
+            like: 389,
+            reply: 13
+        }, {
+            author: '长安月明',
+            avatarText: '月',
+            tag: '理性',
+            tagIcon: '⚖️',
+            text: '其实天涯最厉害的是那种万字长文，现在短视频时代根本没人写了。',
+            date: '2026-06-08 20:44',
+            like: 222,
+            reply: 10
+        }, {
+            author: '洛阳纸贵',
+            avatarText: '洛',
+            tag: '热议',
+            tagIcon: '🔥',
+            text: '视频里提到的传销手法，警察朋友看了都说真实。',
+            date: '2026-06-08 15:20',
+            like: 178,
+            reply: 3
+        }, {
+            author: '金陵旧事',
+            avatarText: '金',
+            tag: '建议',
+            tagIcon: '💡',
+            text: '求一个PDF版本的神贴合集，想离线看。',
+            date: '2026-06-08 10:16',
+            like: 52,
+            reply: 7
+        }, {
+            author: '汴京烟云',
+            avatarText: '汴',
+            tag: '提问',
+            tagIcon: '❓',
+            text: '评论区有没有人知道"小月月"那个帖子怎么样了？',
+            date: '2026-06-07 21:03',
+            like: 31,
+            reply: 4
+        }, {
+            author: '古道西风瘦马',
+            avatarText: '古',
+            tag: '好评',
+            tagIcon: '👍',
+            text: '作为一个00后，看完这个盘点了才知道天涯曾经这么辉煌。',
+            date: '2026-06-07 17:49',
+            like: 264,
+            reply: 16
+        }, {
+            author: '人间清醒',
+            avatarText: '清',
+            tag: '观点',
+            tagIcon: '💬',
+            text: '神贴排行有点争议，我感觉《女友拉我入传销》应该排第一。',
+            date: '2026-06-07 12:08',
+            like: 117,
+            reply: 9
+        }, {
+            author: '社恐小王',
+            avatarText: '恐',
+            tag: '建议',
+            tagIcon: '💡',
+            text: '站内搜索功能希望优化一下，有些帖子名字只能记个大概。',
+            date: '2026-06-06 23:02',
+            like: 43,
+            reply: 1
+        }, {
+            author: '打工人阿强',
+            avatarText: '工',
+            tag: '讨论',
+            tagIcon: '💬',
+            text: '这些老帖子如果能做成有声书感觉会很棒。',
+            date: '2026-06-06 19:35',
+            like: 78,
+            reply: 2
+        }, {
+            author: '猫巷里的猫',
+            avatarText: '猫',
+            tag: '好评',
+            tagIcon: '👍',
+            text: '毕业十年那个帖子真的写出了普通人的历程，不鸡汤但真实。',
+            date: '2026-06-06 14:57',
+            like: 188,
+            reply: 6
+        }, {
+            author: '老衲法号乱来',
+            avatarText: '乱',
+            tag: '热议',
+            tagIcon: '🔥',
+            text: '看到有人提到天涯PK贴吧，其实两者生态完全不一样。',
+            date: '2026-06-05 20:29',
+            like: 96,
+            reply: 14
+        }, {
+            author: '隔壁老王',
+            avatarText: '王',
+            tag: '好评',
+            tagIcon: '👍',
+            text: '希望这个网站能一直做下去，不要让这些记忆消失。',
+            date: '2026-06-05 16:12',
+            like: 302,
+            reply: 5
+        }, {
+            author: '爱潜水的鱼',
+            avatarText: '鱼',
+            tag: '观点',
+            tagIcon: '💬',
+            text: '我是从微博看到这个盘点过来的，天涯是真的宝藏。',
+            date: '2026-06-05 10:39',
+            like: 145,
+            reply: 3
+        }, {
+            author: '青柠微甜',
+            avatarText: '柠',
+            tag: '讨论',
+            tagIcon: '💬',
+            text: '有没有人统计过，这些年天涯养成了多少个知名作家？',
+            date: '2026-06-04 22:45',
+            like: 71,
+            reply: 8
+        }, {
+            author: '晚风吻尽',
+            avatarText: '晚',
+            tag: '好评',
+            tagIcon: '👍',
+            text: '手机端看着很舒服，就是有些老帖子排版需要适配一下。',
+            date: '2026-06-04 18:54',
+            like: 29,
+            reply: 0
+        }, {
+            author: '竹马成双',
+            avatarText: '竹',
+            tag: '理性',
+            tagIcon: '⚖️',
+            text: '感谢整理！这些帖子都是中国互联网的非物质文化遗产了。',
+            date: '2026-06-04 13:20',
+            like: 254,
+            reply: 4
+        }, {
+            author: '一枕槐安',
+            avatarText: '枕',
+            tag: '讨论',
+            tagIcon: '💬',
+            text: '什么时候能开放神贴评论区的截图分享？想转到朋友圈。',
+            date: '2026-06-03 20:11',
+            like: 56,
+            reply: 2
+        }, {
+            author: '半盏流年',
+            avatarText: '盏',
+            tag: '催更',
+            tagIcon: '📢',
+            text: '千万别删帖啊！我在收藏夹里存了好几个了。',
+            date: '2026-06-03 15:38',
+            like: 190,
+            reply: 7
+        }, {
+            author: '岁月缝花',
+            avatarText: '岁',
+            tag: '观点',
+            tagIcon: '💬',
+            text: '其实"小月月"真的有点过了，那篇算不算网络暴力？',
+            date: '2026-06-03 09:26',
+            like: 84,
+            reply: 12
+        }, {
+            author: '墨染青衣',
+            avatarText: '墨',
+            tag: '好评',
+            tagIcon: '👍',
+            text: '每一条评论都像是一个时代的注脚，天涯永不过时。',
+            date: '2026-06-02 21:09',
+            like: 368,
+            reply: 8
+        }, {
+            author: '流年似水',
+            avatarText: '流',
+            tag: '提问',
+            tagIcon: '❓',
+            text: '看视频的时候还在想，现在天涯还能注册吗？',
+            date: '2026-06-02 16:44',
+            like: 18,
+            reply: 3
+        }, {
+            author: '半夏微凉',
+            avatarText: '夏',
+            tag: '讨论',
+            tagIcon: '💬',
+            text: '有些神贴的楼盖了几万层，程序员们考虑过恢复吗？',
+            date: '2026-06-02 12:55',
+            like: 62,
+            reply: 1
+        }, {
+            author: '锦瑟无端',
+            avatarText: '瑟',
+            tag: '好评',
+            tagIcon: '👍',
+            text: '没想到有这么多人和我一样半夜刷天涯，突然觉得不孤单了。',
+            date: '2026-06-01 23:30',
+            like: 214,
+            reply: 6
+        }, {
+            author: '往事随风',
+            avatarText: '往',
+            tag: '建议',
+            tagIcon: '💡',
+            text: '希望出一个"天涯神贴编年史"的时间轴页面。',
+            date: '2026-06-01 19:02',
+            like: 47,
+            reply: 0
+        }, {
+            author: '云淡风轻',
+            avatarText: '云',
+            tag: '理性',
+            tagIcon: '⚖️',
+            text: '我收藏了很多神贴的网页截图，需要的话可以贡献。',
+            date: '2026-06-01 14:18',
+            like: 123,
+            reply: 9
+        }, {
+            author: '长风破浪',
+            avatarText: '风',
+            tag: '热议',
+            tagIcon: '🔥',
+            text: '文采还是天涯网友最强，现在都是表情包大战了。',
+            date: '2026-05-31 22:47',
+            like: 281,
+            reply: 11
+        }, {
+            author: '此间少年',
+            avatarText: '此',
+            tag: '好评',
+            tagIcon: '👍',
+            text: '有一说一，这个网站做的比天涯现在自己的站内搜索好用多了。',
+            date: '2026-05-31 18:26',
+            like: 95,
+            reply: 4
+        }, {
+            author: '初心不改',
+            avatarText: '初',
+            tag: '催更',
+            tagIcon: '📢',
+            text: '蹲一个更新，想看更多关于天涯网红博主的故事。',
+            date: '2026-05-31 12:15',
+            like: 66,
+            reply: 2
+        }, {
+            author: '星尘大海',
+            avatarText: '星',
+            tag: '观点',
+            tagIcon: '💬',
+            text: '帖子里的经典语录要不要整理成金句墙？肯定很出圈。',
+            date: '2026-05-30 20:54',
+            like: 108,
+            reply: 5
+        }, {
+            author: '旧时光机',
+            avatarText: '光',
+            tag: '好评',
+            tagIcon: '👍',
+            text: '从第一页翻到最后一页，感觉像回到了2009年的夏天。',
+            date: '2026-05-30 15:03',
+            like: 420,
+            reply: 17
+        }];
+        // 渲染评论列表
+        const commentListEl = document.getElementById('commentList');
+        commentData.forEach(function(comment) {
+            const item = document.createElement('div');
+            item.className = 'comment-item';
+            item.innerHTML = `
+                <div class="comment-head">
+                    <span class="comment-avatar">${comment.avatarText}</span>
+                    <span class="comment-author">${comment.author}</span>
+                    <span class="comment-date">${comment.date}</span>
+                </div>
+                <div class="comment-tag">${comment.tagIcon} ${comment.tag}</div>
+                <p class="comment-text">${comment.text}</p>
+                <div class="comment-footer">
+                    <span class="comment-reply-btn">回复</span>
+                    <span class="comment-actions">
+                        <span title="点赞">👍 ${comment.like}</span>
+                        <span title="评论">💬 ${comment.reply}</span>
+                    </span>
+                </div>
+            `;
+            commentListEl.appendChild(item);
+        });
+        // 提交留言（示例交互）
+        function submitComment() {
+            const nickname = document.getElementById('commentNickname').value.trim();
+            const content = document.getElementById('commentContent').value.trim();
+            if (!nickname || !content) {
+                alert('请填写昵称和留言内容～');
+                return;
+            }
+            const now = new Date();
+            const pad = n => String(n).padStart(2, '0');
+            const dateStr = `${now.getFullYear()}-${pad(now.getMonth()+1)}-${pad(now.getDate())} ${pad(now.getHours())}:${pad(now.getMinutes())}`;
+            const item = document.createElement('div');
+            item.className = 'comment-item';
+            item.style.animation = 'fadeInUp 0.5s ease both';
+            item.innerHTML = `
+                <div class="comment-head">
+                    <span class="comment-avatar">${nickname.charAt(0)}</span>
+                    <span class="comment-author">${nickname}</span>
+                    <span class="comment-date">${dateStr}</span>
+                </div>
+                <div class="comment-tag">🔥 新留言</div>
+                <p class="comment-text">${content}</p>
+                <div class="comment-footer">
+                    <span class="comment-reply-btn">回复</span>
+                    <span class="comment-actions">
+                        <span>👍 0</span>
+                        <span>💬 0</span>
+                    </span>
+                </div>
+            `;
+            commentListEl.insertBefore(item, commentListEl.firstChild);
+            document.getElementById('commentNickname').value = '';
+            document.getElementById('commentContent').value = '';
+        }
+    </script>
+</body>
+</html>
